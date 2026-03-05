@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog Sepatu - Oliver</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .catalog-header { background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1517466787929-bc90951d0974?w=1920&h=600&fit=crop'); background-size: cover; background-position: center; padding: 150px 0 80px; text-align: center; color: #fff; }
+        .catalog-header h1 { font-size: 3rem; margin-bottom: 15px; }
+        .catalog-header p { font-size: 1.2rem; opacity: 0.9; }
+        .category-title { font-size: 1.8rem; color: #1a1a2e; margin: 40px 0 20px; padding-bottom: 10px; border-bottom: 3px solid #ff6b35; display: inline-block; }
+        .category-section { margin-bottom: 50px; }
+        .catalog-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 30px; padding: 30px 0; }
+        .catalog-item { background: #fff; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); transition: all 0.3s ease; cursor: pointer; }
+        .catalog-item:hover { transform: translateY(-5px); box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15); }
+        .catalog-item img { width: 100%; height: 250px; object-fit: cover; transition: all 0.3s ease; }
+        .catalog-item:hover img { transform: scale(1.05); }
+        .catalog-item-content { padding: 20px; }
+        .catalog-item .category { font-size: 0.8rem; color: #ff6b35; text-transform: uppercase; font-weight: 600; margin-bottom: 5px; }
+        .catalog-item h3 { font-size: 1.2rem; margin-bottom: 10px; color: #1a1a2e; }
+        .catalog-item .price { font-size: 1.3rem; font-weight: 700; color: #ff6b35; margin-bottom: 15px; }
+        .catalog-item .specs { font-size: 0.85rem; color: #6c757d; margin-bottom: 15px; }
+        .catalog-item .specs li { margin-bottom: 5px; }
+        .catalog-item .specs i { margin-right: 8px; color: #1a1a2e; }
+        .catalog-badge { display: inline-block; padding: 5px 12px; background: #ff6b35; color: #fff; border-radius: 20px; font-size: 0.75rem; font-weight: 600; margin-bottom: 10px; }
+        
+        @media (max-width: 768px) { 
+            .catalog-header h1 { font-size: 2rem; } 
+            .category-title { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="navbar">
+                <div class="logo"><i class="fas fa-shoe-prints"></i><span>Oliver</span></div>
+                <nav><ul class="nav-links"><li><a href="index.html">Beranda</a></li><li><a href="katalog.html">Katalog</a></li><li><a href="index.html#about">Tentang</a></li><li><a href="index.html#contact">Kontak</a></li></ul></nav>
+            </div>
+        </div>
+    </header>
+    <section class="hero" style="background: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),url('https://images.unsplash.com/photo-1517466787929-bc90951d0974?w=1920&h=600&fit=crop'); background-size: cover; background-position: center; padding: 150px 0; text-align: center; color: #fff;">
+        <div class="container">
+            <h1 style="font-size: 3rem; margin-bottom: 15px;">Katalog Sepatu Sport</h1>
+            <p style="font-size: 1.2rem; opacity: 0.9;">Koleksi sepatu futsal, sepak bola, dan running terbaik</p>
+        </div>
+    </section>
+    <section class="products">
+        <div class="container">
+            
+            <!-- Futsal Category -->
+            <div class="category-section">
+                <h2 class="category-title"><i class="fas fa-futbol"></i> Sepatu Futsal</h2>
+                <div class="catalog-grid">
+                    <a href="https://www.ortuseight.com/id/product/5837L" target="_blank" class="catalog-item" style="text-decoration: none; color: inherit;">
+                        <img src="C:\mapil toko sepau\image\foto1.jpg" alt="ortuseight Futsal">
+                        <span class="catalog-badge">Best Seller</span>
+                        <div class="catalog-item-content">
+                            <p class="category">Futsal</p>
+                            <h3>JOGOSALA RADIANT Deep Aquamarine Camo</h3>
+                            <p class="price">Rp  549,000.</p>
+                            <ul class="specs">
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.specs.id/specs-speedblaze-4-in-white-brook-green-bluebird-spe1020533.html" target="_blank" class="catalog-item" style="text-decoration: none; color: inherit;">
+                        <img src="C:\mapil toko sepau\image\foto2.webp" alt="specs Futsal">
+                        <div class="catalog-item-content">
+                            <p class="category">Futsal</p>
+                            <h3>SPECS SPEEDBLAZE 4 IN-WHITE/BROOK GREEN/BLUEBIRD</h3>
+                            <p class="price">Rp 599.800</p>
+                            <ul class="specs">
+                        </div>
+                    </a>
+                    
+                    <a href="CATALYST CYCLONE TF" target="_blank" class="catalog-item" style="text-decoration: none; color: inherit;">
+                        <img src="C:\mapil toko sepau\image\foto3.jpg" alt="ortuseight Futsal">
+                        <span class="catalog-badge">Baru</span>
+                        <div class="catalog-item-content">
+                            <p class="category">Futsal</p>
+                            <h3>Puma Future Futsal</h3>
+                            <p class="price">Rp 479.000</p>
+                            <ul class="specs">
+                        </div>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Sepak Bola Category -->
+            <div class="category-section">
+                <h2 class="category-title"><i class="fas fa-football-ball"></i> Sepatu Sepak Bola</h2>
+                <div class="catalog-grid">
+                    <a href="https://www.ortuseight.com/id/product/5506?promotion=163" target="_blank" class="catalog-item" style="text-decoration: none; color: inherit;">
+                        <img src="C:\mapil toko sepau\image\foto4.jpg" alt="ortuseight Soccer">
+                        <span class="catalog-badge">Populer</span>
+                        <div class="catalog-item-content">
+                            <p class="category">Sepak Bola</p>
+                            <h3>CATALYST STELLAR FG SE White</h3>
+                            <p class="price">Rp 999.000</p>
+                            <ul class="specs">
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.ortuseight.com/id/product/5405" target="_blank" class="catalog-item" style="text-decoration: none; color: inherit;">
+                        <img src="C:\mapil toko sepau\image\foto5.jpg" alt="ortuseight Soccer">
+                        <div class="catalog-item-content">
+                            <p class="category">Sepak Bola</p>
+                            <h3>CATALYST LEGION V6 FG White</h3>
+                            <p class="price">Rp 629.100</p>
+                            <ul class="specs">
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.specs.id/specs-lightspeed-reborn-meta-xr-fg-citadel-lucid-lemon.html" target="_blank" class="catalog-item" style="text-decoration: none; color: inherit;">
+                        <img src="C:\mapil toko sepau\image\foto6.webp" alt="specs ">
+                        <span class="catalog-badge">Diskon 15%</span>
+                        <div class="catalog-item-content">
+                            <p class="category">Sepak Bola</p>
+                            <h3>SPECS LIGHTSPEED REBORN META XR FG-CITADEL/LUCID LEMON</h3>
+                            <p class="price">Rp 699.800</p>
+                            <ul class="specs">
+                        </div>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Running Category -->
+            <div class="category-section">
+                <h2 class="category-title"><i class="fas fa-running"></i> Sepatu Running</h2>
+                <div class="catalog-grid">
+                    <a href="https://www.ortuseight.com/id/product/5825" target="_blank" class="catalog-item" style="text-decoration: none; color: inherit;">
+                        <img src="C:\mapil toko sepau\image\foto7.jpg" alt="ortuseight Running">
+                        <span class="catalog-badge">Best Seller</span>
+                        <div class="catalog-item-content">
+                            <p class="category">Running</p>
+                            <h3>SOLAR 2.0 Ortus</h3>
+                            <p class="price">Rp 2.399.000</p>
+                            <ul class="specs">
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.ortuseight.com/id/product/5833" target="_blank" class="catalog-item" style="text-decoration: none; color: inherit;">
+                        <img src="C:\mapil toko sepau\image\foto8.jpg" alt="ortuseight Running">
+                        <span class="catalog-badge">Baru</span>
+                        <div class="catalog-item-content">
+                            <p class="category">Running</p>
+                            <h3>Adidas Ultraboost</h3>
+                            <p class="price">Rp 699.000</p>
+                            <ul class="specs">
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.specs.id/specs-sepatu-running-neoswift-w-artic-ice-heavenly-pink-rose-smoke-spe1040172.html" target="_blank" class="catalog-item" style="text-decoration: none; color: inherit;">
+                        <img src="C:\mapil toko sepau\image\foto9.webp" alt="specs ru">
+                        <div class="catalog-item-content">
+                            <p class="category">Running</p>
+                            <h3>SPECS NEOSWIFT WOMEN-ARTIC ICE/HEAVENLY PINK/ROSE SMOKE</h3>
+                            <p class="price">Rp 599.800</p>
+                            <ul class="specs">
+                        </div>
+                    </a>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section"><h3>Oliver</h3><p>Situs penjualan sepatu online terpercaya di Indonesia.</p><div class="social-links"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-whatsapp"></i></a></div></div>
+                <div class="footer-section"><h4>Tautan Cepat</h4><ul><li><a href="index.html">Beranda</a></li><li><a href="katalog.html">Katalog</a></li><li><a href="index.html#about">Tentang Kami</a></li><li><a href="index.html#contact">Kontak</a></li></ul></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2026 Oliver. All rights reserved.</p></div>
+        </div>
+    </footer>
+</body>
+</html>
+
